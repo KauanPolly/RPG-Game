@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+      "target": "ES2020",      /* Importante para o BigInt e novos recursos */
+      "module": "commonjs",
+      "outDir": "./dist",      /* Onde os arquivos .js serão salvos */
+      "rootDir": "./src",      /* Onde estão seus arquivos .ts */
+      "strict": true,
+      "esModuleInterop": true
+    }
+  }

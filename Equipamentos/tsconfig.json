@@ -1,0 +1,20 @@
+{
+    "compilerOptions": {
+      /* 1. Versão do JavaScript */
+      "target": "ES2020",        /* Necessário para BigInt, Generics e recursos novos rodarem bem */
+      
+      /* 2. Módulos */
+      "module": "commonjs",      /* Padrão para rodar no Node.js */
+      "esModuleInterop": true,   /* Ajuda na compatibilidade entre tipos de módulos */
+  
+      /* 3. Pastas */
+      "rootDir": "./src",        /* Onde você escreve os .ts */
+      "outDir": "./dist",        /* Onde o computador salva os .js */
+  
+      /* 4. Segurança */
+      "strict": true,            /* Ativa todas as verificações de segurança (essencial para aprender) */
+      "skipLibCheck": true,      /* Pula checagem de arquivos de biblioteca para economizar tempo */
+      "forceConsistentCasingInFileNames": true /* Garante que maiúsculas/minúsculas nos nomes de arquivo estão corretas */
+    },
+    "include": ["src/**/*"]
+  }

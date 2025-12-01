@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    /* --- 1. Configurações Básicas --- */
+    "target": "ES2020",          /* Garante suporte a Async/Await e BigInt */
+    "module": "commonjs",        /* Padrão para Node.js */
+    "rootDir": "./src",          /* Onde estão seus códigos .ts */
+    "outDir": "./dist",          /* Onde ficarão os .js compilados */
+    
+    /* --- 2. Rigor e Segurança --- */
+    "strict": true,              /* Ativa checagem rigorosa (Null, Any, etc) */
+    "esModuleInterop": true,     /* Melhora compatibilidade de módulos */
+    "forceConsistentCasingInFileNames": true,
+
+    /* --- 3. FUNCIONALIDADES ESPECIAIS (Importante!) --- */
+    "experimentalDecorators": true, /* Habilita o uso de @Decorators */
+    "emitDecoratorMetadata": true   /* Ajuda tipos complexos com decorators */
+  },
+  "include": ["src/**/*"]
+}
